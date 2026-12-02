@@ -24,7 +24,7 @@ const processRobotProgram = (programStr: string) => {
         return 6 + current - previous
     })
 
-    console.log(steps.reduce(sum, 0) + program[0])
+    console.log(steps.reduce(sum, 0))
 }
 
 const readFileAndRunProgram = (fileName: string) => {
